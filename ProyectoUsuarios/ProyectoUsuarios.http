@@ -1,0 +1,40 @@
+@ProyectoUsuarios_HostAddress = https://localhost:7237
+
+### Registrar un usuario nuevo
+POST {{ProyectoUsuarios_HostAddress}}/api/usuarios/registro
+Content-Type: application/json
+
+{
+  "correoElectronico": "prueba@test.com",
+  "contrasena": "secreta123"
+}
+
+### Iniciar Sesión (Login)
+POST {{ProyectoUsuarios_HostAddress}}/api/usuarios/login
+Content-Type: application/json
+
+{
+  "correoElectronico": "prueba@test.com",
+  "contrasena": "secreta123"
+}
+
+### Iniciar Sesión (Login)
+POST {{ProyectoUsuarios_HostAddress}}/api/usuarios/login
+Content-Type: application/json
+
+{
+  "correoElectronico": "usuario@gmail.com",
+  "contrasena": "tortugas"
+}
+
+### Registrar un nuevo Cliente vinculado al Usuario
+POST {{ProyectoUsuarios_HostAddress}}/api/clientes/registro
+Content-Type: application/json
+
+{
+  "clave": "CL-001",
+  "nombre": "Juan Pérez",
+  "edad": 35,
+  "fechaNacimiento": "1991-05-20T00:00:00Z",
+  "usuarioId": "019ed3c7-32eb-7959-8d49-a5290c369b2b"
+}
