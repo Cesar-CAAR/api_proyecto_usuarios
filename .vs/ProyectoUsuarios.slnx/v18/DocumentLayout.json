@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Cesar\\Desktop\\Backend\\ProyectoUsuarios\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|c:\\users\\cesar\\desktop\\backend\\proyectousuarios\\proyectousuarios\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|solutionrelative:proyectousuarios\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|c:\\users\\cesar\\desktop\\backend\\proyectousuarios\\proyectousuarios\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|solutionrelative:proyectousuarios\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|c:\\users\\cesar\\desktop\\backend\\proyectousuarios\\proyectousuarios\\dtos\\loginusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|solutionrelative:proyectousuarios\\dtos\\loginusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|c:\\users\\cesar\\desktop\\backend\\proyectousuarios\\proyectousuarios\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|solutionrelative:proyectousuarios\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2E9BC888-70FD-D7CA-91DA-62C2E196D766}|ProyectoUsuarios\\ProyectoUsuarios.csproj|c:\\users\\cesar\\desktop\\backend\\proyectousuarios\\proyectousuarios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -54,11 +54,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ProyectoUsuarios.http",
               "DocumentMoniker": "C:\\Users\\Cesar\\Desktop\\Backend\\ProyectoUsuarios\\ProyectoUsuarios\\ProyectoUsuarios.http",
               "RelativeDocumentMoniker": "ProyectoUsuarios\\ProyectoUsuarios.http",
@@ -67,25 +67,24 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
               "WhenOpened": "2026-06-17T04:04:47.346Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Dockerfile",
               "DocumentMoniker": "C:\\Users\\Cesar\\Desktop\\Backend\\ProyectoUsuarios\\ProyectoUsuarios\\Dockerfile",
               "RelativeDocumentMoniker": "ProyectoUsuarios\\Dockerfile",
               "ToolTip": "C:\\Users\\Cesar\\Desktop\\Backend\\ProyectoUsuarios\\ProyectoUsuarios\\Dockerfile",
               "RelativeToolTip": "ProyectoUsuarios\\Dockerfile",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBEAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBEAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-06-21T10:04:05.718Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "LoginUsuarioDto.cs",
               "DocumentMoniker": "C:\\Users\\Cesar\\Desktop\\Backend\\ProyectoUsuarios\\ProyectoUsuarios\\DTOs\\LoginUsuarioDto.cs",
               "RelativeDocumentMoniker": "ProyectoUsuarios\\DTOs\\LoginUsuarioDto.cs",
@@ -93,8 +92,7 @@
               "RelativeToolTip": "ProyectoUsuarios\\DTOs\\LoginUsuarioDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T04:28:21.598Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-17T04:28:21.598Z"
             },
             {
               "$type": "Document",
@@ -158,13 +156,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Cesar\\Desktop\\Backend\\ProyectoUsuarios\\ProyectoUsuarios\\appsettings.json",
               "RelativeDocumentMoniker": "ProyectoUsuarios\\appsettings.json",
               "ToolTip": "C:\\Users\\Cesar\\Desktop\\Backend\\ProyectoUsuarios\\ProyectoUsuarios\\appsettings.json",
               "RelativeToolTip": "ProyectoUsuarios\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-06-17T02:46:10.842Z",
               "EditorCaption": ""

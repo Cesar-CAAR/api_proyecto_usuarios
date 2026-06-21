@@ -15,4 +15,4 @@ EXPOSE 8080
 ENV ASPNETCORE_URLS=http://+:8080
 
 # ¡IMPORTANTE! Cambia "NombreDeTuAPI.dll" por el nombre real de tu proyecto
-ENTRYPOINT ["dotnet", "NombreDeTuAPI.dll"]
+ENTRYPOINT ["dotnet", "ProyectoUsuarios.dll"]
